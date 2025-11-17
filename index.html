@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lista de Contactos</title>
+
+    <link rel="stylesheet" href="index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <main>
+       <div id="todo-container">
+
+            <h1>Lista de Contactos</h1>
+
+          <div id="contact-form">
+          <label for="input-name">Nombre</label>
+          <input type="text" id="input-name" placeholder="Nombre y Apellido">
+            <p id="form-error" class="form-error">
+                * El Nombre y Apellido ambos deben comenzar por mayusculas.
+            </p>
+
+
+         <label for="input-phone">Número de telefono</label>
+         <input type="text" id="input-phone" placeholder="04121234567">
+        <button id="input-button">Crear</button>
+          </div>																																											
+
+<ul id="contact-list">
+
+    <li class="contact-item">
+        <input type="text" class="contact-input name" value="Adrian Ricaurte" disabled>
+        <input type="text" class="contact-input phone" value="04125503133" disabled>
+
+        <button class="btn edit-btn">✏️</button>
+        <button class="btn delete-btn">❌</button>
+    </li>
+
+    <li class="contact-item">
+        <input type="text" class="contact-input name" value="Jose Gomez" disabled>
+        <input type="text" class="contact-input phone" value="04143144314" disabled>
+
+        <button class="btn edit-btn">✏️</button>
+        <button class="btn delete-btn">❌</button>
+    </li>
+
+</ul>
+
+        </div>
+    </main>
+</body>
+</html>
